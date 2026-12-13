@@ -232,8 +232,8 @@ Developed for **CSE124: Data Structure** at the **Department of Computer Science
 | :--- | :---: | :--- |
 | **Abdullah Al Fahad** *(Team Leader)* | `261-15-316` | Core Architecture (`game.c`, `main.c`, `Makefile`), Object Pool (`ds_pool`) & Binary Min-Heap (`ds_heap`), Combat & Auto-Aim (`combat.c`), 4-Zone World (`world.c`), Git Integration & Debugging |
 | **Shinjan Talukder** | `261-15-189` | Wave Queue (`ds_queue`) & Doubly Linked List (`ds_list`), Enemy AI & Night Spirit Boss (`zombie.c`), BFS Asset Pipeline (`assets.c`), Automated Unit Testing (`make test`) & Complexity Analysis |
-| **Shahanaz Airin** | `261-15-438` | Information Collection, Requirement Analysis, UI/HUD Review & Playtesting, Project Planning, Presentation Preparation & Project Report Documentation |
-| **Shahrea Ahmed** | `261-15-391` | Information Collection, Stakeholder Coordination (Mr. Mehadi Hasan), System Flowchart & Architecture Diagrams, Project Planning, Presentation Preparation & Project Report Documentation |
+| **Shahanaz Airin** | `261-15-438` | Information Collection, UI/HUD Review & Playtesting |
+| **Shahrea Ahmed** | `261-15-391` | Information Collection|
 | **Narattum Saha** | `261-15-267` | Dynamic Stack (`ds_stack`) & Pure-LIFO Weapon Inventory (`weapon.c`), Player Controls (`player.c`), Ground Pickup System (`pickup.c`), High-Score File Persistence (`score.c`, `scores.txt`) & QA Debugging |
 
 ---
